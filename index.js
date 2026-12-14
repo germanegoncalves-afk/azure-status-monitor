@@ -12,6 +12,7 @@ app.use(cors());
 // Servicios fijos para tu dashboard de estado
 const MONITORED_SERVICES = [
     { name: 'Portfolio (GitHub Pages)', url: 'https://germanegoncalves-afk.github.io/portfolio/' },
+    { name: 'Norte Dental (Chatbot)', url: 'https://business-bot-demo.vercel.app/' },
     { name: 'Azure Portal', url: 'https://portal.azure.com' }
 ];
 
